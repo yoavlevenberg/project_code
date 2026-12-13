@@ -1,5 +1,7 @@
 # DoubleTaskManager
 
+> **Note:** This was my 12th-grade final project (2024), written entirely on my own. It is no longer maintained.
+
 Double Task Manager is a computer managment app that gives you controll over all process that run on devices in your network.
 
 ## Download
